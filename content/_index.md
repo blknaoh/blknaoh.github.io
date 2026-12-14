@@ -57,19 +57,11 @@ sections:
         **National Natural Science Foundation of China · Young Scientists Fund (C)**\
         The Photoacoustic Coupling Mechanism and Distributed Demodulation Algorithm for Cross-Modal Underwater Acoustic Communication Based on Hollow-Core Fiber. Grant 62601710 has been approved for January 2027 to December 2029.
 
-        **State Key Laboratory of Ocean Sensing · Internal research project**\
-        A high-sensitivity low-frequency hydrophone for underwater sensing (OSZ-2025PY17). January 2026 to December 2027, ongoing.
+        Yang also leads one internal research project at a State Key Laboratory.
 
-        ### Key technical contributor
+        ### Other research projects
 
-        **Key Research and Development Program of Hainan Province**\
-        Cooperative networking for heterogeneous groups of airborne and marine platforms ([ZDYF2025GXJS010](https://doi.org/10.1109/JOE.2026.3679238)). February 2025 to February 2027, ongoing.
-
-        **Guangdong Marine Economic Development Fund · Key project**\
-        [Development and commercialization of integrated communication and navigation chips and marine information systems](https://nr.gd.gov.cn/attachment/0/499/499555/3993058.pdf#page=4). May 2021 to May 2023, completed.
-
-        **National Key Research and Development Program of China**\
-        Terminal design and system development for ocean monitoring networks ([2018YFB1802303](https://www.telecomsci.com/cn/article/doi/10.11959/j.issn.1000-0801.2021149)). September 2019 to November 2024, completed.
+        Yang has served as a key technical contributor to three projects, one each under the Hainan Provincial Key R&D Program, the Guangdong Marine Economic Development Fund and the National Key R&D Program of China.
 
         ### Research awards
 
