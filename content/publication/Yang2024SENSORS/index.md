@@ -1,5 +1,5 @@
 ---
-title: 'Integrated Acoustic-Optic-Magnetic Sensing: Enabling Telemetry via Submarine Cables'
+title: 'Integrated Acoustic-Optic-Magnetic Sensing: Enabling Telemetry via Submarine Cables'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
@@ -47,7 +47,8 @@ abstract: Communication is crucial for underwater telemetry with autonomous unde
 tags: []
 
 # Display this page in the Featured widget?
-featured: false
+summary: "In sea trials, a submarine cable carried data between an underwater vehicle and a shore station at about 1,117 bps upstream and 7.2 bps downstream."
+featured: true
 
 # Custom links (uncomment lines below)
 # links:

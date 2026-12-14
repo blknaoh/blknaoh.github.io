@@ -22,7 +22,7 @@ publication_types:
 - article-journal
 publication: "*Journal of Marine Science and Application*"
 publication_short: ''
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+abstract: 针对长多径水声信道，将信道缩短与球形译码结合，用迭代序列检测减小码间干扰。研究在2 km距离上比较了不同频段的接收误码率。
 tags:
 - Underwater acoustic communications (UACs)
 - Maximum likelihood sequence estimation (MLSE)
@@ -39,6 +39,4 @@ url_source: ''
 url_video: ''
 projects: []
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

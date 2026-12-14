@@ -26,7 +26,7 @@ publication_types:
 publication: In *2023 IEEE International Conference on Signal Processing, Communications
   and Computing (ICSPCC)*
 publication_short: In *ICSPCC 2023* - Zhhengzhou, China
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+abstract: 研究利用神经网络根据水声信道特征选择调制方式和编码方案，在仿真数据上比较了不同网络模型的选择效果。
 tags: []
 featured: false
 url_pdf: ''
@@ -43,6 +43,4 @@ image:
   preview_only: false
 projects: []
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

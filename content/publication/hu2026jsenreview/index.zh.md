@@ -9,11 +9,11 @@ authors:
 - Zhengyi Zhao
 - Hang Xu
 - Jianquan Yao
-date: "2026-09-07T00:00:00Z"
+date: "2026-11-01T00:00:00Z"
 doi: "10.1109/JSEN.2026.3732339"
-publishDate: "2026-09-07T00:00:00Z"
+publishDate: "2026-11-01T00:00:00Z"
 publication_types: ["article-journal"]
-publication: "*IEEE Sensors Journal*（已接收，待出版）"
+publication: "*IEEE Sensors Journal*, 26(21), 32029–32043"
 abstract: 本文综述激光诱导声学技术在跨空—海界面直接通信中的发展与应用。
 tags:
 - 激光诱导声学

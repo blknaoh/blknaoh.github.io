@@ -25,7 +25,7 @@ publication_types:
 publication: In *2023 3rd International Conference on Electrical, Computer, Communications
   and Mechatronics Engineering (ICECCME)*
 publication_short: In *ICECCME 2023* - Tenerife, Canary Islands, Spain
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+abstract: 通过测量水声节点间的距离，自适应调整数据重传策略。研究在舟山群岛摘箬山岛附近海域验证了测距和数据传输效果。
 tags: []
 featured: false
 url_pdf: ''
@@ -42,6 +42,4 @@ image:
   preview_only: false
 projects: []
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

@@ -27,7 +27,7 @@ publication_types:
 publication: In *2023 IEEE International Conference on Signal Processing, Communications
   and Computing (ICSPCC)*
 publication_short: In *ICSPCC 2023* - Zhengzhou, China
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+abstract: 系统利用矢量水听器长期监测船舶辐射噪声，通过互谱分析估计船舶来向。研究用仿真和海试数据检验了船舶检测与方位估计效果。
 tags:
 - Vector Hydrophone
 - Direction of Arrival
@@ -48,6 +48,4 @@ image:
   preview_only: false
 projects: []
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

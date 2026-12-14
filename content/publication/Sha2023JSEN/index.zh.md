@@ -24,7 +24,7 @@ publication_types:
 - article-journal
 publication: "*IEEE Sensors Journal*"
 publication_short: ''
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+abstract: 利用无刷直流电机转速与磁干扰之间的相关性消除电机干扰，再用小波变换抑制环境噪声，改善作业型水下机器人对海底电缆的磁探测和定位。
 tags:
 - Brushless DC Motor
 - Interference Cancellation
@@ -42,6 +42,4 @@ url_source: ''
 url_video: ''
 projects: []
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

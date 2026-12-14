@@ -14,7 +14,7 @@ date: "2026-05-12T00:00:00Z"
 doi: "10.1109/JOE.2026.3679238"
 publishDate: "2026-01-01T00:00:00Z"
 publication_types: ["article-journal"]
-publication: "*IEEE Journal of Oceanic Engineering*"
+publication: "*IEEE Journal of Oceanic Engineering*, 51(3), 2478–2494"
 abstract: Underwater salient object detection is complicated by image degradation and large object-scale variation. This paper proposes an effective receptive field-guided parallel-resolution ConvNet to combine receptive-field control with multiresolution representation, improving detection of salient underwater objects in challenging visual scenes.
 tags:
 - Underwater salient object detection

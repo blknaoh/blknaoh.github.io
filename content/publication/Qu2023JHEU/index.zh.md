@@ -13,7 +13,7 @@ publishDate: '2023-11-01T00:00:00Z'
 publication_types:
 - article-journal
 publication: "*哈尔滨工程大学学报*"
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+abstract: 综述海洋物联网中的水声通信技术，从水声信道特性、通信体制和组网方式讨论海洋观测数据如何从水下回传。
 tags:
 - 水声通信
 - 海洋物联网
@@ -34,6 +34,4 @@ image:
   preview_only: false
 projects: []
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

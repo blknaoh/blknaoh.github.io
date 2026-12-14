@@ -14,14 +14,15 @@ doi: 10.3390/jmse12122340
 publishDate: '2024-12-20T00:00:00Z'
 publication_types:
 - article-journal
-publication: "*Journal of Marine Science and Engineering*"
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+publication: "*Journal of Marine Science and Engineering*, 12(12), 2340"
+abstract: 水下换能器发出的声波能否穿过水面，被空中的无人机接收？研究人员在不同高度和水平距离上测量了接收声压和信道响应，分析了水气界面传输损失对直接声通信的影响。
 tags:
 - 跨介质通信
 - 水声通信
 - 空中声通信
 - OFDM
-featured: false
+summary: "水下发射、空中接收。实验测量了声波穿过水面后的传输损失和信道响应。"
+featured: true
 url_doi: https://doi.org/10.3390/jmse12122340
 url_pdf: ''
 url_code: ''
@@ -37,6 +38,4 @@ image:
   preview_only: false
 projects: []
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

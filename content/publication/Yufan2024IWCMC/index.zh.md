@@ -24,7 +24,7 @@ publication_types:
 - paper-conference
 publication: In *2024 International Wireless Communications and Mobile Computing (IWCMC)*
 publication_short: In *IWCMC 2024* - Ayia Napa, Cyprus
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+abstract: 研究利用自组织网络连接海岛、海面和空中观测节点。在舟山群岛摘箬山岛开展的测试中，数据传输成功率超过90%。
 tags: []
 featured: false
 url_pdf: ''
@@ -41,6 +41,4 @@ image:
   preview_only: false
 projects: []
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

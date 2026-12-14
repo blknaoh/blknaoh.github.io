@@ -21,8 +21,8 @@ doi: 10.1016/j.marpolbul.2026.119872
 publishDate: '2026-01-01T00:00:00Z'
 publication_types:
 - article-journal
-publication: "*Marine Pollution Bulletin*"
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+publication: "*Marine Pollution Bulletin*, 231, 119872"
+abstract: 研究使用浙江近岸浮游植物监测数据训练Tapnet模型，预测高密度浮游植物的时空分布。模型在2018至2019年高密度样本上的F1分数为73.58%。
 tags:
 - Marine environmental monitoring
 - Phytoplankton
@@ -44,6 +44,4 @@ image:
   preview_only: false
 projects: []
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

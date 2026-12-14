@@ -13,6 +13,19 @@ authors:
 - admin
 - Yan Wei
 - Fengzhong Qu
+author_notes:
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- "Corresponding author"
+- ""
+- ""
 date: "2026-05-25T00:00:00Z"
 doi: "10.1109/OCEANS66983.2026.11616862"
 publishDate: "2026-05-25T00:00:00Z"

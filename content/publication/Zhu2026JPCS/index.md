@@ -10,8 +10,8 @@ authors:
 date: "2026-06-01T00:00:00Z"
 doi: "10.1088/1742-6596/3265/1/012019"
 publishDate: "2026-06-01T00:00:00Z"
-publication_types: ["article-journal"]
-publication: "*Journal of Physics: Conference Series*"
+publication_types: ["paper-conference"]
+publication: "*Journal of Physics: Conference Series*, 3265(1), 012019"
 abstract: Laser-acoustic cross-medium communication is affected by speckle noise introduced during optical detection. This paper studies speckle noise suppression for laser-acoustic cross-medium communication systems and evaluates processing methods that improve signal quality for cross-interface links.
 tags:
 - Cross-medium communication

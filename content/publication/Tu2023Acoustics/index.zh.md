@@ -6,7 +6,7 @@ authors:
 - admin
 - Jie Xi
 - Yulin Jiang
-- Yan Wei
+- Wei Yan
 - Fengzhong Qu
 author_notes:
 - 通讯作者
@@ -17,7 +17,7 @@ publication_types:
 - presentation
 publication: In *185th Meeting of the Acoustical Society of America*
 publication_short: In *Acoustics 2023* - Sydney, Australia
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+abstract: 针对移动水声信道中的时延和多普勒扩展，先用频域判决反馈均衡缩短信道，再在时域处理剩余干扰。研究在水库中验证了水下航行器与岸站之间的通信。
 tags: []
 featured: false
 url_pdf: ''
@@ -33,6 +33,4 @@ image:
   focal_point: ''
   preview_only: false
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

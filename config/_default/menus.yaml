@@ -7,6 +7,12 @@ main:
   - name: Home
     url: '#about'
     weight: 10
+  - name: Research
+    url: '#research'
+    weight: 12
+  - name: Service
+    url: '#service'
+    weight: 14
   - name: Posts
     url: '#posts'
     weight: 20

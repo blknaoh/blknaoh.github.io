@@ -18,11 +18,21 @@ zh:
   title: Shaojian Yang
   params:
     description: 杨劭坚的个人学术主页。
+    locale:
+      date_format: '2006年1月2日'
+    publications:
+      date_format: '2006年1月'
   menu:
     main:
       - name: 简介
         url: '#about'
         weight: 10
+      - name: 项目与奖励
+        url: '#research'
+        weight: 12
+      - name: 服务与指导
+        url: '#service'
+        weight: 14
       - name: 博文
         url: '#posts'
         weight: 20

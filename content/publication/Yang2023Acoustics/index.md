@@ -9,7 +9,7 @@ authors:
   - Yimu Yang
   - Xingbin Tu
   - Xuesong Lu
-  - Yan Wei
+  - Wei Yan
   - Fengzhong Qu
 
 # Author notes (optional)

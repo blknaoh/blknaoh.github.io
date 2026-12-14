@@ -5,7 +5,7 @@ authors:
 - Yimu Yang
 - Xingbin Tu
 - Xuesong Lu
-- Yan Wei
+- Wei Yan
 - Fengzhong Qu
 author_notes:
 - 通讯作者
@@ -16,9 +16,7 @@ publication_types:
 - presentation
 publication: In *185th Meeting of the Acoustical Society of America*
 publication_short: In *Acoustics 2023* - Sydney, Australia
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
-summary: Our findings reveal the successful establishment of a direct acoustic communication
-  link between the water and air interface, achieving a data rate of 4.565 kbps.
+abstract: 水下换能器发出的声信号直接穿过水面，由无人机上的录音设备接收。实验测量了20个位置的声压级，并实现了速率为4.565 kbps的水空直接声通信。
 tags: []
 featured: false
 url_pdf: ''
@@ -36,4 +34,3 @@ image:
 projects: []
 slides: ''
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

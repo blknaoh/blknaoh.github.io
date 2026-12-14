@@ -9,6 +9,15 @@ authors:
 - Yan Wei
 - Xingbin Tu
 - Fengzhong Qu
+author_notes:
+- ""
+- ""
+- ""
+- "通讯作者"
+- ""
+- ""
+- ""
+- ""
 date: "2025-09-12T00:00:00Z"
 doi: "10.1109/ICICSP66564.2025.11338420"
 publishDate: "2025-09-12T00:00:00Z"

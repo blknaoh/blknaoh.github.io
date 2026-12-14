@@ -9,6 +9,47 @@ sections:
     content:
       title: 简介
       username: admin
+  - block: markdown
+    id: research
+    content:
+      title: 项目与奖励
+      text: |-
+        ### 国家自然科学基金
+
+        **青年科学基金项目（C类）**，已获批。杨劭坚任项目负责人。
+
+        《空芯光纤跨模态水声通信的光声耦合机制与分布式解调算法研究》（批准号62601710），执行期为2027年1月至2029年12月。
+
+        ### 科研奖励
+
+        **2026年度中国造船工程学会科技进步一等奖**\
+        空海跨域光声多模态通信与自适应组网关键技术研究及应用（排名4/15）
+
+        **2025年度中国通信学会科学技术奖一等奖**\
+        高性能远程水声通信与跨域协同组网技术及应用（排名9/13）
+
+        **2023年度浙江省技术发明奖一等奖**\
+        轻量化高速中频水声通信技术与应用（排名4/6）
+    design:
+      columns: '2'
+  - block: markdown
+    id: service
+    content:
+      title: 服务与指导
+      text: |-
+        ### 学术服务
+
+        2026年5月，在三亚举行的OCEANS 2026国际会议上担任“水声遥测与通信”分会场主席。7月，受邀在苏州“光与海”论坛作报告《[非对准场景下的直接声学跨介质通信：信道建模与实验验证](/zh/publication/wang2026oceanscrossmedium/)》。
+
+        曾为*The Journal of the Acoustical Society of America*、*IEEE Sensors Journal*、*IEEE Sensors Letters*、*IEEE Transactions on Intelligent Vehicles*、*International Journal of Communication Systems*和*Scientific Reports*审稿。
+
+        ### 学生指导
+
+        协助指导7名研究生。作为第一指导教师，指导3名研究生获第九届（2026）全国大学生嵌入式芯片与系统设计竞赛FPGA创新设计赛道全国一等奖。
+
+        与瞿逢重教授共同指导的本科生科研训练项目《基于正交时延尺度空间调制的水声通信研究》获国家级立项。
+    design:
+      columns: '2'
   - block: collection
     id: posts
     content:
@@ -45,9 +86,10 @@ sections:
   - block: collection
     content:
       title: 近期论文与专利
+      count: 8
       text: |-
         {{% callout note %}}
-        可在[论文与专利](./publication/)页面按类型、主题和时间继续浏览。
+        按类型、年份或关键词[查看全部论文与专利](./publication/)。
         {{% /callout %}}
       filters:
         folders:
@@ -65,7 +107,7 @@ sections:
       email: sjyang@zju.edu.cn
       phone: +86 138 5995 0256
       address:
-        street: 平澜路 2118 号 A08-520
+        street: 平澜路2118号A08-520
         city: 杭州
         region: 浙江
         postcode: '311215'

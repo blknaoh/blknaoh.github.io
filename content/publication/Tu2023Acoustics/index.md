@@ -9,7 +9,7 @@ authors:
   - admin
   - Jie Xi
   - Yulin Jiang
-  - Yan Wei
+  - Wei Yan
   - Fengzhong Qu
 # Author notes (optional)
 author_notes: 

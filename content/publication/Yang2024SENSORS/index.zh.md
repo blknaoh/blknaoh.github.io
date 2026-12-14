@@ -1,5 +1,5 @@
 ---
-title: Integrated Acoustic-Optic-Magnetic Sensing: Enabling Telemetry via Submarine Cables
+title: 'Integrated Acoustic-Optic-Magnetic Sensing: Enabling Telemetry via Submarine Cables'
 authors:
 - admin
 - Yiran Wei
@@ -24,9 +24,10 @@ publishDate: '2024-10-20T00:00:00Z'
 publication_types:
 - paper-conference
 publication: In *IEEE SENSORS 2024* - Kobe, Japan
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+abstract: 水下航行器通过声波向岸站回传数据，岸站利用海缆产生的磁场向航行器发送信息。海试中，上行和下行速率分别约为1117 bps和7.2 bps。
 tags: []
-featured: false
+summary: "海试中，水下航行器利用海底光电复合缆与岸站双向通信，上行速率约为1117 bps，下行速率约为7.2 bps。"
+featured: true
 url_pdf: ''
 url_code: ''
 url_dataset: ''
@@ -40,6 +41,4 @@ image:
   focal_point: ''
   preview_only: false
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

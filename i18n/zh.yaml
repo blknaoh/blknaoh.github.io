@@ -1,0 +1,10 @@
+- id: interests
+  translation: 研究方向
+- id: more_publications
+  translation: 查看全部论文与专利
+- id: pub_article_journal
+  translation: 期刊论文
+- id: pub_paper_conference
+  translation: 会议论文
+- id: pub_presentation
+  translation: 会议报告

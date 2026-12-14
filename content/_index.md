@@ -42,6 +42,47 @@ sections:
       title: Biography
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
+  - block: markdown
+    id: research
+    content:
+      title: Funding and Awards
+      text: |-
+        ### National Natural Science Foundation of China
+
+        **The Photoacoustic Coupling Mechanism and Distributed Demodulation Algorithm for Cross-Modal Underwater Acoustic Communication Based on Hollow-Core Fiber**
+
+        Shaojian Yang is the principal investigator for this approved Young Scientists Fund (C) project. Grant 62601710 runs from January 2027 to December 2029.
+
+        ### Research awards
+
+        **2026 · First Prize for Scientific and Technological Progress**, Chinese Society of Naval Architects and Marine Engineers\
+        Multimodal optical and acoustic communication and adaptive networking across the air–sea interface (4th of 15 contributors)
+
+        **2025 · First Prize, Science and Technology Award**, China Institute of Communications\
+        Long-range underwater acoustic communication and cooperative networking across domains (9th of 13 contributors)
+
+        **2023 · First Prize, Zhejiang Provincial Technological Invention Award**\
+        Lightweight, high-speed underwater acoustic communication at mid frequencies (4th of 6 contributors)
+    design:
+      columns: '2'
+  - block: markdown
+    id: service
+    content:
+      title: Service and Mentoring
+      text: |-
+        ### Academic service
+
+        In May 2026, Yang chaired the “Acoustic Telemetry and Communication 1” session at OCEANS 2026 Sanya. In July, he gave an invited talk at the Light and Ocean Forum in Suzhou on [direct water-to-air acoustic communication](/publication/wang2026oceanscrossmedium/) with a misaligned transmitter and receiver.
+
+        He has reviewed manuscripts for *The Journal of the Acoustical Society of America*, *IEEE Sensors Journal*, *IEEE Sensors Letters*, *IEEE Transactions on Intelligent Vehicles*, *International Journal of Communication Systems* and *Scientific Reports*.
+
+        ### Student mentoring
+
+        Yang has helped supervise seven graduate students. As lead adviser, he guided a team of three graduate students to a national first prize in the FPGA Innovation Design track of the 9th National College Student Embedded Chip and System Design Competition in 2026.
+
+        He and Professor Fengzhong Qu co-supervised an undergraduate project on orthogonal delay-scale space modulation for underwater acoustic communication. The project was selected for national support.
+    design:
+      columns: '2'
 #  - block: skills
 #    content:
 #      title: Skills
@@ -202,10 +243,11 @@ sections:
       view: card
   - block: collection
     content:
-      title: Recent Publications
+      title: Recent Papers and Patents
+      count: 8
       text: |-
         {{% callout note %}}
-        Quickly discover relevant content by [filtering publications](./publication/).
+        [Browse all papers and patents](./publication/) by type, year or keyword.
         {{% /callout %}}
       filters:
         folders:

@@ -16,8 +16,8 @@ doi: 10.1109/JOE.2026.3679238
 publishDate: '2026-01-01T00:00:00Z'
 publication_types:
 - article-journal
-publication: "*IEEE Journal of Oceanic Engineering*"
-abstract: 该条目为杨劭坚相关的论文或会议论文成果。中文页面保留正式发表题名，并提供作者、期刊/会议、DOI 与相关链接等元数据；详细英文摘要见英文页面。
+publication: "*IEEE Journal of Oceanic Engineering*, 51(3), 2478–2494"
+abstract: 水下图像中目标的尺度差异较大。研究通过调节有效感受野，结合多种分辨率下提取的特征，检测水下显著目标。
 tags:
 - Underwater salient object detection
 - Effective receptive field
@@ -39,6 +39,4 @@ image:
   preview_only: false
 projects: []
 slides: ''
-summary: 论文成果条目。
 ---
-该页面为该论文/会议论文的中文成果页。题名保留正式发表题名；作者、期刊/会议、DOI 和相关链接与英文页面同步。

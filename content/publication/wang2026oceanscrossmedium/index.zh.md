@@ -1,5 +1,5 @@
 ---
-title: "失准场景下的声学跨介质直接通信：信道建模与实验验证"
+title: "非对准场景下的直接声学跨介质通信：信道建模与实验验证"
 authors:
 - Mingjinghan Wang
 - admin
@@ -14,7 +14,7 @@ doi: "10.1109/OCEANS66983.2026.11617022"
 publishDate: "2026-05-25T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*OCEANS 2026 Sanya*"
-abstract: 该研究针对收发端失准场景开展声学跨介质直接通信信道建模与实验验证。
+abstract: 当水下发射端与空中接收端不在同一垂线上时，位置偏移会改变声波的传播路径。研究建立了这一场景下的信道模型，并用实验数据进行验证。
 tags:
 - 跨介质通信
 - 信道建模

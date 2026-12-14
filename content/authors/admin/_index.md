@@ -24,13 +24,13 @@ organizations:
     url: https://www.zju.edu.cn/english/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include underwater communications, distributed acoustic sensing and ocean Internet of Things.
+bio: I study underwater acoustic communications, distributed acoustic sensing and direct communication across the water–air interface.
 
 # Interests to show in About widget
 interests:
-  - Underwater Communications 
-  - Ocean Internet of Things
-  - Distributed Acoustic Sensing
+  - Underwater acoustic communications
+  - Distributed acoustic sensing
+  - Cross-medium acoustic communications
 
 # Education to show in About widget
 education:
@@ -64,14 +64,15 @@ social:
 highlight_name: true
 ---
 
-Ethan Shaojian Yang (杨劭坚) was born in Zhangzhou, China, in 1997, where he spent his childhood and the first five years of primary school. In the summer of 2008, he moved to Xiamen, China, where he completed his final year of primary school and six years of secondary school. He received the B.S. degree in Communication Engineering from Tiangong University, Tianjin, China, in 2019, and the Ph.D. degree in Ocean Technology and Engineering from Ocean College, Zhejiang University, Zhoushan, China, in 2025, under the supervision of Professor Fengzhong Qu (瞿逢重) and co-supervision of Associate Professor Yan Wei (魏艳). 
+Ethan Shaojian Yang (杨劭坚) is a postdoctoral fellow and assistant research fellow at the State Key Laboratory of Ocean Sensing, ZJU-Hangzhou Global Scientific and Technological Innovation Center, Zhejiang University. He began his postdoctoral research in July 2025, working jointly with the College of Information Science and Electronic Engineering under Professors Guanding Yu (余官定) and Fengzhong Qu (瞿逢重).
 
-He is currently a Postdoctoral Fellow at the State Key Laboratory of Ocean Sensing, Zhejiang University, with a joint appointment between the College of Information Science and Electronic Engineering and the ZJU-Hangzhou Global Scientific and Technological Innovation Center. He works under the supervision of Professor Guanding Yu (余官定) and Professor Fengzhong Qu (瞿逢重). His research interests include underwater acoustic communications, distributed acoustic sensing, and the ocean Internet of Things.
+He studies underwater acoustic communications and signal processing. His work explores how underwater instruments can send data to shore or to an airborne receiver. In sea trials, he and his colleagues used a submarine cable for [two-way communication](/publication/yang2024sensors/) between an underwater vehicle and a shore station. In a separate experiment, they demonstrated a [direct water-to-air acoustic link](/publication/yang2024jmsefeasibility/) from a submerged transmitter to a drone without a surface relay.
 
-He pioneered a groundbreaking infrastructure-free architecture for wide-area ocean data backhaul, solving a long-standing critical challenge in extreme marine environments such as the deep open ocean and polar regions—areas where traditional surface buoy relays and seabed hydrophone deployments are simply not feasible. This innovative solution has been thoroughly tested and validated through multiple successful sea trials. He was instrumental in developing a next-generation underwater acoustic communication system that set a new global performance benchmark for its class. This breakthrough was recognized as one of China's Top Ten Marine Science and Technology Advances and was prominently featured on the front page of China Science Daily.
+As of December 2026, 34 of his [journal and conference papers](/publication/) have been published or accepted. He is the first or corresponding author of nine. He is a named inventor on 39 Chinese invention patent applications. Of the 27 granted patents, two list him as the first inventor.
 
-He has published or accepted more than 20 peer-reviewed academic papers, among which 8 are as the first or corresponding author. He has built a portfolio of more than 30 Chinese invention patent applications, including granted patents and published applications. He has been an IEEE Student Member since 2020 and became an IEEE Member in 2024. He is also a Member of the CIC and the Chinese Institute of Electronics (CIE).
+Born in Zhangzhou, Fujian, in 1997, he moved to Xiamen in 2008. He earned a B.Eng. in Communication Engineering from Tiangong University in 2019 and a Ph.D. in Ocean Technology and Engineering from Zhejiang University in 2025. His doctoral adviser was Professor Fengzhong Qu.
+
+He joined IEEE as a student member in 2020 and became a member in 2024. He also belongs to the China Institute of Communications and the Chinese Institute of Electronics.
 
 Ethan chose the name "Ethan" himself and uses "Shaojian Yang" in formal documents. Outside of academia, he enjoys traveling, reading, and connecting with people from diverse backgrounds. He has lived in or visited 64 cities across China and has also had opportunities to travel to Japan and Australia for academic conferences.
-
 {style="text-align: justify;"}
