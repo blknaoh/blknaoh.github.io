@@ -1,16 +1,13 @@
 (function () {
-  const data = window.SJY_FOOTPRINTS || { countries: [], cities: [], districts: [], meta: {} };
+  const data = window.SJY_FOOTPRINTS || { countries: [], cities: [], meta: {} };
   const page = document.body.dataset.lang === "zh" ? "zh" : "en";
   const labels = {
     zh: {
       countries: "国家/地区",
       cities: "城市级行政区",
-      districts: "县区",
       firstVisit: "首次到访",
       countryLevel: "国家/地区级记录",
       cityLevel: "城市级行政区记录",
-      districtLevel: "县区级记录",
-      noDistricts: "待补充",
       china: "中国",
       japan: "日本",
       australia: "澳大利亚",
@@ -20,12 +17,9 @@
     en: {
       countries: "Countries/regions",
       cities: "City-level areas",
-      districts: "Districts/counties",
       firstVisit: "First visit",
       countryLevel: "Country/region-level record",
       cityLevel: "City-level record",
-      districtLevel: "District/county-level record",
-      noDistricts: "reserved",
       china: "China",
       japan: "Japan",
       australia: "Australia",
@@ -50,8 +44,7 @@
 
   const yearValues = [
     ...data.countries.map((item) => item.firstVisit),
-    ...data.cities.map((item) => item.firstVisit),
-    ...(data.districts || []).map((item) => item.firstVisit)
+    ...data.cities.map((item) => item.firstVisit)
   ].filter(Number.isFinite);
   const yearMin = Math.min(...yearValues);
   const yearMax = Math.max(...yearValues);
@@ -118,8 +111,7 @@
     world: L.layerGroup().addTo(map),
     foreignCities: L.layerGroup().addTo(map),
     chinaBase: L.layerGroup().addTo(map),
-    china: L.layerGroup().addTo(map),
-    districts: L.layerGroup().addTo(map)
+    china: L.layerGroup().addTo(map)
   };
   const bounds = {
     all: L.latLngBounds([]),
@@ -134,12 +126,6 @@
 
   function regionLine(item) {
     if (item.kind === "country") return labels.countryLevel;
-    if (item.kind === "district") {
-      const parts = page === "zh"
-        ? [item.province, item.city].filter(Boolean)
-        : [item.cityEn || item.city, item.provinceEn || item.province].filter(Boolean);
-      return parts.length ? parts.join(" · ") : labels.districtLevel;
-    }
     const province = page === "zh" ? item.province : item.provinceEn || item.province;
     return [province, labels.cityLevel].filter(Boolean).join(" · ");
   }
@@ -402,26 +388,6 @@
       .catch(() => {});
   }
 
-  function renderDistrictRecords() {
-    const tasks = (data.districts || []).map((district) => {
-      const url = district.geojson || (district.adcode ? `https://geo.datav.aliyun.com/areas_v3/bound/${district.adcode}.json` : "");
-      if (!url) return Promise.resolve();
-      return fetch(url)
-        .then((response) => response.json())
-        .then((geojson) => {
-          L.geoJSON(geojson, {
-            style: visitedStyle({ ...district, kind: "district" }),
-            onEachFeature: (_feature, layer) => {
-              featureBounds(layer, "china");
-              bindVisitedFeature(layer, { ...district, kind: "district" });
-            }
-          }).addTo(layers.districts);
-        })
-        .catch(() => {});
-    });
-    return Promise.all(tasks);
-  }
-
   function fitAll() {
     if (bounds.all.isValid()) {
       map.fitBounds(bounds.all.pad(0.04), { padding: [18, 18], animate: false });
@@ -433,7 +399,6 @@
   function setStats() {
     setText("fp-country-count", data.countries.length);
     setText("fp-city-count", data.cities.length);
-    setText("fp-district-count", (data.districts || []).length || labels.noDistricts);
     setStatTooltip("countries", continentGroups.map(([continent, label]) => {
       const count = data.countries.filter((country) => countryContinents[country.id] === continent).length;
       return `${label} ${count}`;
@@ -472,7 +437,6 @@
     renderWorld(),
     renderForeignCityAreas(),
     renderChinaBase(),
-    renderChinaVisitedAreas(),
-    renderDistrictRecords()
+    renderChinaVisitedAreas()
   ]).then(fitAll);
 })();

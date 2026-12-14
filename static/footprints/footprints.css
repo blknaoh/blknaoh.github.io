@@ -109,9 +109,9 @@ body.footprints-page {
 
 .fp-stats {
   display: grid;
-  grid-template-columns: repeat(3, minmax(112px, 1fr));
+  grid-template-columns: repeat(2, minmax(112px, 1fr));
   gap: 10px;
-  min-width: min(420px, 100%);
+  min-width: min(280px, 100%);
 }
 
 .fp-stat {
@@ -260,10 +260,6 @@ body.footprints-page {
   background: var(--fp-accent-2);
 }
 
-.fp-dot.district {
-  background: var(--fp-accent-3);
-}
-
 .leaflet-container {
   background: #e9f0f3;
   font-family: inherit;
@@ -335,8 +331,13 @@ body.footprints-page {
   }
 
   .fp-stats {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     min-width: 0;
+  }
+
+  .fp-stat:first-child[data-tooltip]::after {
+    left: 0;
+    right: auto;
   }
 
   .fp-stat {
@@ -355,10 +356,6 @@ body.footprints-page {
 }
 
 @media (max-width: 540px) {
-  .fp-stats {
-    grid-template-columns: 1fr;
-  }
-
   .fp-title {
     font-size: 1.75rem;
   }

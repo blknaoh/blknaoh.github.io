@@ -115,24 +115,5 @@ window.SJY_FOOTPRINTS = {
     { id: "tokyo", name: "东京都", nameEn: "Tokyo Metropolis", country: "JP", province: "东京都", firstVisit: 2025, lat: 35.676, lng: 139.650, boundary: { iso: "JPN", level: "ADM1", name: "Tokyo" }, photos: [], source: "paper-map" },
     { id: "yamanashi", name: "山梨县", nameEn: "Yamanashi Prefecture", country: "JP", province: "山梨县", firstVisit: 2025, lat: 35.664, lng: 138.568, boundary: { iso: "JPN", level: "ADM1", name: "Yamanashi" }, photos: [], source: "paper-map" },
     { id: "hokkaido", name: "北海道", nameEn: "Hokkaido", country: "JP", province: "北海道", firstVisit: 2025, lat: 43.220, lng: 142.863, boundary: { iso: "JPN", level: "ADM1", name: "Hokkaido" }, photos: [], source: "paper-map" }
-  ],
-  districts: [
-    /*
-      Future county/district interface:
-      {
-        id: "xiangcheng-zhangzhou",
-        name: "芗城区",
-        nameEn: "Xiangcheng District",
-        country: "CN",
-        province: "福建",
-        city: "漳州",
-        adcode: "350602",
-        firstVisit: 1997,
-        lat: 24.51,
-        lng: 117.65,
-        geojson: "/footprints/districts/350602.geojson",
-        photos: []
-      }
-    */
   ]
 };

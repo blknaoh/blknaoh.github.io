@@ -88,7 +88,7 @@ sections:
 
         ### Student mentoring
 
-        As lead adviser, Yang guided a graduate student team to a [national first prize in the FPGA Innovation Design track](http://www.fpgachina.cn/notice-details.html?id=62) of the 9th National College Student Embedded Chip and System Design Competition in 2026.
+        As lead adviser, Yang guided a graduate student team to a [national first prize in the FPGA Innovation Design track](http://www.fpgachina.cn/notice-details.html?id=62) of the 9th National College Student Embedded Chip and System Design Competition in 2026 ([7,251 teams](https://news.xjtu.edu.cn/info/1219/237151.htm) registered across the Chip Design and FPGA Innovation Design tracks, and [100 teams](https://news.upc.edu.cn/info/1432/121724.htm) won national first prizes in the FPGA track).
 
         He and Professor Fengzhong Qu co-supervised an undergraduate project on orthogonal delay-scale space modulation for underwater acoustic communication. The project was selected for national support.
     design:
@@ -290,7 +290,6 @@ sections:
       text: 
       # Contact (add or remove contact options as necessary)
       email: sjyang@zju.edu.cn
-      phone: +86 138 5995 0256
       address:
         street: A08-520, 2118 Pinglan Rd.
         city: Hangzhou
@@ -302,7 +301,7 @@ sections:
       coordinates:
         latitude: '30.2636'
         longitude: '120.2993'  
-      # Automatically link email and phone or display as text?
+      # Automatically link the email address?
       autolink: true    
     design:
       columns: '2'

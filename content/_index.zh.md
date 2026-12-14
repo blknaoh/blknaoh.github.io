@@ -55,7 +55,7 @@ sections:
 
         ### 学生指导
 
-        作为第一指导教师，指导研究生团队获第九届（2026）全国大学生嵌入式芯片与系统设计竞赛[FPGA创新设计赛道全国一等奖](http://www.fpgachina.cn/notice-details.html?id=62)。
+        作为第一指导教师，指导研究生团队获第九届（2026）全国大学生嵌入式芯片与系统设计竞赛[FPGA创新设计赛道全国一等奖](http://www.fpgachina.cn/notice-details.html?id=62)（芯片设计和FPGA创新设计两个赛道共[7251支队伍](https://news.xjtu.edu.cn/info/1219/237151.htm)报名，FPGA赛道有[100支队伍](https://news.upc.edu.cn/info/1432/121724.htm)获全国一等奖）。
 
         与瞿逢重教授共同指导的本科生科研训练项目《基于正交时延尺度空间调制的水声通信研究》获国家级立项。
     design:
@@ -116,7 +116,6 @@ sections:
       subtitle:
       text:
       email: sjyang@zju.edu.cn
-      phone: +86 138 5995 0256
       address:
         street: 平澜路2118号A08-520
         city: 杭州
