@@ -45,13 +45,31 @@ sections:
   - block: markdown
     id: research
     content:
-      title: Funding and Awards
+      title: Projects and Awards
       text: |-
-        ### National Natural Science Foundation of China
+        ### Talent program
 
-        **The Photoacoustic Coupling Mechanism and Distributed Demodulation Algorithm for Cross-Modal Underwater Acoustic Communication Based on Hollow-Core Fiber**
+        **Young Talent Support Program, Zhejiang Association for Science and Technology**\
+        In November 2026, Yang was selected for the [2027–2029 cohort](https://www.zast.org.cn/col/col1673860/art/2026/art_9e8ed16570ef4d5ca5ce4142852efd18.html) through the Acoustical Society of Zhejiang Province.
 
-        Shaojian Yang is the principal investigator for this approved Young Scientists Fund (C) project. Grant 62601710 runs from January 2027 to December 2029.
+        ### Principal investigator
+
+        **National Natural Science Foundation of China · Young Scientists Fund (C)**\
+        The Photoacoustic Coupling Mechanism and Distributed Demodulation Algorithm for Cross-Modal Underwater Acoustic Communication Based on Hollow-Core Fiber. Grant 62601710 has been approved for January 2027 to December 2029.
+
+        **State Key Laboratory of Ocean Sensing · Internal research project**\
+        A high-sensitivity low-frequency hydrophone for underwater sensing (OSZ-2025PY17). January 2026 to December 2027, ongoing.
+
+        ### Key technical contributor
+
+        **Key Research and Development Program of Hainan Province**\
+        Cooperative networking for heterogeneous groups of airborne and marine platforms ([ZDYF2025GXJS010](https://doi.org/10.1109/JOE.2026.3679238)). February 2025 to February 2027, ongoing.
+
+        **Guangdong Marine Economic Development Fund · Key project**\
+        [Development and commercialization of integrated communication and navigation chips and marine information systems](https://nr.gd.gov.cn/attachment/0/499/499555/3993058.pdf#page=4). May 2021 to May 2023, completed.
+
+        **National Key Research and Development Program of China**\
+        Terminal design and system development for ocean monitoring networks ([2018YFB1802303](https://www.telecomsci.com/cn/article/doi/10.11959/j.issn.1000-0801.2021149)). September 2019 to November 2024, completed.
 
         ### Research awards
 

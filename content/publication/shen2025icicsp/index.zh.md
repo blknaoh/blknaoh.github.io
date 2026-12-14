@@ -40,4 +40,6 @@ image:
 projects: []
 ---
 
+英文原题 · [A High-Efficiency Underwater Acoustic Communication Transmission Protocol for Deep-Sea Image Acquisition](https://doi.org/10.1109/ICICSP66564.2025.11338420)
+
 相关博文 · [水下相机发完一张图，要等回音吗？](/zh/post/underwater-image-feedback/)

@@ -1,6 +1,5 @@
 ---
-title: A Feasibility Study of Cross-Medium Direct Acoustic Communication Between Underwater
-  and Airborne Nodes
+title: "水下节点与空中节点间跨介质直接声通信的可行性研究"
 authors:
 - admin
 - Yi Lu
@@ -47,5 +46,7 @@ image:
 projects: []
 slides: ''
 ---
+
+英文原题 · [A Feasibility Study of Cross-Medium Direct Acoustic Communication Between Underwater and Airborne Nodes](https://doi.org/10.3390/jmse12122340)
 
 相关博文 · [无人机偏离声源正上方，还能收到水下信号吗？](/zh/post/water-air-acoustic-link/)

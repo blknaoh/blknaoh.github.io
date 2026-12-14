@@ -48,4 +48,6 @@ image:
 projects: []
 ---
 
+英文原题 · [Spatiotemporal Distribution Design for Zhejiang Coastal Phytoplankton Monitoring Stations Based on Multi-Variable 3DCNN Model](https://doi.org/10.1109/OCEANS66983.2026.11616862)
+
 相关博文 · [判断一个监测站的情况，要看周围多大一片海？](/zh/post/coastal-monitoring-stations/)
