@@ -9,12 +9,21 @@ authors:
 - Yuhan Zhang
 - Fengzhong Qu
 - Yan Wei
+author_notes:
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- "Corresponding author"
 date: "2026-05-25T00:00:00Z"
 doi: "10.1109/OCEANS66983.2026.11617022"
 publishDate: "2026-05-25T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "In *OCEANS 2026 Sanya*"
-abstract: This paper models and experimentally validates direct acoustic cross-medium communication when the transmitter and receiver are misaligned.
+abstract: "In an anechoic tank, a microphone above the surface was offset horizontally by 2 m from a submerged source. The wave model included evanescent components. For four binary phase-shift keying signals, correlations between predicted and measured channel impulse response envelopes exceeded 0.99."
 tags:
 - Cross-medium communication
 - Channel modeling
@@ -29,3 +38,5 @@ image:
   preview_only: false
 projects: []
 ---
+
+Research note · [Can a drone hear an underwater transmitter off to one side?](/post/water-air-acoustic-link/)

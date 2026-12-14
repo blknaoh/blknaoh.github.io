@@ -12,12 +12,10 @@ authors:
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
 # and it will be replaced with their full name and linked to their profile.
 
-# Author notes (optional)
-author_notes: 
+author_notes:
 - ""
 - ""
-- "Corresponding Author"
-- ""
+- "Corresponding author"
 - ""
 - ""
 - ""

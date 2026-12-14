@@ -8,6 +8,14 @@ authors:
 - Jinyu Qian
 - Yan Wei
 - Fengzhong Qu
+author_notes:
+- ""
+- ""
+- ""
+- ""
+- ""
+- "Corresponding author"
+- ""
 date: "2026-05-03T00:00:00Z"
 doi: "10.1109/ICASSP55912.2026.11461378"
 publishDate: "2026-05-04T00:00:00Z"

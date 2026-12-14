@@ -8,15 +8,13 @@ authors:
 - Yulin Jiang
 - Wei Yan
 - Fengzhong Qu
-author_notes:
-- 通讯作者
 date: '2023-12-06T00:00:00Z'
 doi: 10.1121/10.0023447
 publishDate: '2023-10-01T00:00:00Z'
 publication_types:
 - presentation
-publication: In *185th Meeting of the Acoustical Society of America*
-publication_short: In *Acoustics 2023* - Sydney, Australia
+publication: "*The Journal of the Acoustical Society of America*, 154(4 Supplement), A249（第185届美国声学学会会议摘要）"
+publication_short: "*JASA*, 154, A249（会议摘要）"
 abstract: 针对移动水声信道中的时延和多普勒扩展，先用频域判决反馈均衡缩短信道，再在时域处理剩余干扰。研究在水库中验证了水下航行器与岸站之间的通信。
 tags: []
 featured: false

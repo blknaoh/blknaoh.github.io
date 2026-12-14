@@ -20,7 +20,7 @@ doi: 10.1007/s11804-024-00387-5
 publishDate: '2024-01-20T00:00:00Z'
 publication_types:
 - article-journal
-publication: "*Journal of Marine Science and Application*"
+publication: "*Journal of Marine Science and Application*, 23(1), 238–246"
 publication_short: ''
 abstract: 针对长多径水声信道，将信道缩短与球形译码结合，用迭代序列检测减小码间干扰。研究在2 km距离上比较了不同频段的接收误码率。
 tags:

@@ -1,5 +1,5 @@
 ---
-title: "一种用于潜水器的海缆无线磁通信解调方法及系统"
+title: "Demodulation for Wireless Magnetic Communication Between a Submarine Cable and a Submersible"
 authors:
 - 涂星滨
 - 赵俊凯
@@ -8,47 +8,23 @@ authors:
 - 张祝军
 - 沙子童
 - 瞿逢重
-date: "2026-03-12T00:00:00Z"
-doi: ""
-publishDate: "2026-03-12T00:00:00Z"
+date: "2026-06-26T00:00:00Z"
+publishDate: "2026-06-26T00:00:00Z"
 publication_types: ["patent"]
-publication: "Chinese invention patent application. Application publication no.: CN122293194A. Status: Published invention application."
-publication_short: "Chinese Invention Patent"
-abstract: "Chinese invention patent application associated with Shaojian Yang / 杨劭坚. Application publication no.: CN122293194A. Status: Published invention application. Source: CNIPA Patent Publication and Gazette."
-summary: "Published invention application: CN122293194A."
+publication: "Chinese invention patent application (published), CN122293194A"
+publication_short: "Chinese invention patent application (published), CN122293194A"
+abstract: "Application 202610299232.4 was filed on 12 March 2026. The application was published on 26 June 2026."
+summary: "Application 202610299232.4 was filed on 12 March 2026. The application was published on 26 June 2026."
 tags:
 - Chinese invention patents
 featured: false
 links:
-- name: CNIPA gazette record
-  url: "http://epub.cnipa.gov.cn/patent/CN122293194A"
-- name: CNIPA patent publication search
-  url: "https://epub.cnipa.gov.cn/"
-url_pdf: ""
-url_code: ""
-url_dataset: ""
-url_poster: ""
-url_project: ""
-url_slides: ""
-url_source: ""
-url_video: ""
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
-projects: []
-slides: ""
+- name: "CNIPA publication search"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN122293194A/zh"
 ---
 
-This Chinese invention patent application is listed as an individual entry together with journal and conference papers.
+**Original Chinese title**
 
-- Application publication no.: CN122293194A
-- Filing date: 2026-03-12
-- Application publication date: 2026-06-26
-- Inventors: 涂星滨; 赵俊凯; 卢家勋; 杨劭坚; 张祝军; 沙子童; 瞿逢重
-- Status: Published invention application
-- Source: CNIPA Patent Publication and Gazette
-- Official gazette record: <http://epub.cnipa.gov.cn/patent/CN122293194A>
-- Official search: <https://epub.cnipa.gov.cn/>
-
-*Note:* The CNIPA patent register and official search system control for later legal-status changes.
+一种用于潜水器的海缆无线磁通信解调方法及系统

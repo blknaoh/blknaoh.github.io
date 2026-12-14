@@ -1,5 +1,5 @@
 ---
-title: "一种基于有效感受野调控的水下声学目标识别方法"
+title: "Underwater Acoustic Target Recognition by Adjusting the Effective Receptive Field"
 authors:
 - 瞿逢重
 - 朱昊頔
@@ -7,47 +7,25 @@ authors:
 - 魏艳
 - 朱江
 - 涂星滨
-date: "2024-05-06T00:00:00Z"
-doi: ""
-publishDate: "2024-05-06T00:00:00Z"
+date: "2024-09-24T00:00:00Z"
+publishDate: "2024-09-24T00:00:00Z"
 publication_types: ["patent"]
-publication: "Chinese invention patent. Grant publication no.: CN118135389B. Status: Granted."
-publication_short: "Chinese Invention Patent"
-abstract: "Chinese invention patent associated with Shaojian Yang / 杨劭坚. Grant publication no.: CN118135389B. Status: Granted. Source: CNIPA Patent Publication and Gazette."
-summary: "Granted: CN118135389B."
+publication: "Chinese invention patent (granted), CN118135389B"
+publication_short: "Chinese invention patent (granted), CN118135389B"
+abstract: "Application 202410547532.0 was filed on 6 May 2024. The grant was announced on 24 September 2024."
+summary: "Application 202410547532.0 was filed on 6 May 2024. The grant was announced on 24 September 2024."
 tags:
 - Chinese invention patents
 featured: false
 links:
-- name: CNIPA gazette record
-  url: "http://epub.cnipa.gov.cn/patent/CN118135389B"
-- name: CNIPA patent publication search
-  url: "https://epub.cnipa.gov.cn/"
-url_pdf: ""
-url_code: ""
-url_dataset: ""
-url_poster: ""
-url_project: ""
-url_slides: ""
-url_source: ""
-url_video: ""
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
-projects: []
-slides: ""
+- name: "CNIPA publication search"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN118135389B/zh"
 ---
 
-This Chinese invention patent is listed as an individual entry together with journal and conference papers.
+**Original Chinese title**
 
-- Grant publication no.: CN118135389B
-- Filing date: 2024-05-06
-- Grant publication date: 2024-09-24
-- Inventors: 瞿逢重; 朱昊頔; 杨劭坚; 魏艳; 朱江; 涂星滨
-- Status: Granted
-- Source: CNIPA Patent Publication and Gazette
-- Official gazette record: <http://epub.cnipa.gov.cn/patent/CN118135389B>
-- Official search: <https://epub.cnipa.gov.cn/>
+一种基于有效感受野调控的水下声学目标识别方法
 
-*Note:* The CNIPA patent register and official search system control for later legal-status changes.
+Related applications · [WO2025217958A1](/publication/patent-wo2025217958a1/) · [US20260360104A1](/publication/patent-us20260360104a1/)

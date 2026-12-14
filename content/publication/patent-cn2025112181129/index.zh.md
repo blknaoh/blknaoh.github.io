@@ -1,5 +1,5 @@
 ---
-title: 一种适用于高浊度海域的营养盐分析方法及系统
+title: "一种适用于高浊度海域的营养盐分析方法及系统"
 authors:
 - 瞿逢重
 - 何佳敏
@@ -10,47 +10,19 @@ authors:
 - 朱江
 - 吴叶舟
 - 涂星滨
-date: '2025-08-28T00:00:00Z'
-doi: ''
-publishDate: '2025-08-28T00:00:00Z'
-publication_types:
-- patent
-publication: 中国发明专利。授权公告号：CN120757197B。状态：已授权。
-publication_short: 中国发明专利
-abstract: 与杨劭坚相关的中国发明专利。授权公告号：CN120757197B。状态：已授权。来源：国家知识产权局中国专利公布公告。
-summary: 已授权：CN120757197B。
+date: "2025-12-16T00:00:00Z"
+publishDate: "2025-12-16T00:00:00Z"
+publication_types: ["patent"]
+publication: "中国发明专利（已授权），CN120757197B"
+publication_short: "中国发明专利（已授权），CN120757197B"
+abstract: "申请号202511218112.9，申请日为2025年8月28日，2025年12月16日获授权。"
+summary: "申请号202511218112.9，申请日为2025年8月28日，2025年12月16日获授权。"
 tags:
 - 中国发明专利
 featured: false
 links:
-- name: 国家知识产权局公告记录
-  url: http://epub.cnipa.gov.cn/patent/CN120757197B
-- name: 国家知识产权局专利公布公告检索
-  url: https://epub.cnipa.gov.cn/
-url_pdf: ''
-url_code: ''
-url_dataset: ''
-url_poster: ''
-url_project: ''
-url_slides: ''
-url_source: ''
-url_video: ''
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
-slides: ''
+- name: "国家知识产权局公布公告查询"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN120757197B/zh"
 ---
-该中国发明专利作为单独成果条目列出，并与期刊论文、会议论文共同展示。
-
-- 授权公告号：CN120757197B
-- 申请日：2025-08-28
-- 授权公告日：2025-12-16
-- 发明人：瞿逢重; 何佳敏; 杨劭坚; 韩海斌; 李莉; 魏艳; 朱江; 吴叶舟; 涂星滨
-- 状态：已授权
-- 来源：国家知识产权局中国专利公布公告
-- 官方公告记录：<http://epub.cnipa.gov.cn/patent/CN120757197B>
-- 官方检索入口：<https://epub.cnipa.gov.cn/>
-
-*说明：法律状态及后续变更以国家知识产权局专利登记簿和官方检索系统为准。*

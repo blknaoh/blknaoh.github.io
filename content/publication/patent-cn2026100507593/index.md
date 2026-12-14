@@ -1,5 +1,5 @@
 ---
-title: "基于数据驱动和水声网络的海洋浮游植物丰度监测方法"
+title: "Data-Driven Monitoring of Marine Phytoplankton Abundance Using Underwater Acoustic Networks"
 authors:
 - 瞿逢重
 - 韩海斌
@@ -11,47 +11,23 @@ authors:
 - 朱昊頔
 - 白华军
 - 魏艳
-date: "2026-01-15T00:00:00Z"
-doi: ""
-publishDate: "2026-01-15T00:00:00Z"
+date: "2026-05-26T00:00:00Z"
+publishDate: "2026-05-26T00:00:00Z"
 publication_types: ["patent"]
-publication: "Chinese invention patent. Grant publication no.: CN121542644B. Status: Granted."
-publication_short: "Chinese Invention Patent"
-abstract: "Chinese invention patent associated with Shaojian Yang / 杨劭坚. Grant publication no.: CN121542644B. Status: Granted. Source: CNIPA Patent Publication and Gazette."
-summary: "Granted: CN121542644B."
+publication: "Chinese invention patent (granted), CN121542644B"
+publication_short: "Chinese invention patent (granted), CN121542644B"
+abstract: "Application 202610050759.3 was filed on 15 January 2026. The grant was announced on 26 May 2026."
+summary: "Application 202610050759.3 was filed on 15 January 2026. The grant was announced on 26 May 2026."
 tags:
 - Chinese invention patents
 featured: false
 links:
-- name: CNIPA gazette record
-  url: "http://epub.cnipa.gov.cn/patent/CN121542644B"
-- name: CNIPA patent publication search
-  url: "https://epub.cnipa.gov.cn/"
-url_pdf: ""
-url_code: ""
-url_dataset: ""
-url_poster: ""
-url_project: ""
-url_slides: ""
-url_source: ""
-url_video: ""
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
-projects: []
-slides: ""
+- name: "CNIPA publication search"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN121542644B/zh"
 ---
 
-This Chinese invention patent is listed as an individual entry together with journal and conference papers.
+**Original Chinese title**
 
-- Grant publication no.: CN121542644B
-- Filing date: 2026-01-15
-- Grant publication date: 2026-05-26
-- Inventors: 瞿逢重; 韩海斌; 袁宇; 乔月依; 杨劭坚; 章旻昊; 钱靖瑜; 朱昊頔; 白华军; 魏艳
-- Status: Granted
-- Source: CNIPA Patent Publication and Gazette
-- Official gazette record: <http://epub.cnipa.gov.cn/patent/CN121542644B>
-- Official search: <https://epub.cnipa.gov.cn/>
-
-*Note:* The CNIPA patent register and official search system control for later legal-status changes.
+基于数据驱动和水声网络的海洋浮游植物丰度监测方法

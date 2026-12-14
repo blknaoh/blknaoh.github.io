@@ -9,6 +9,14 @@ authors:
 - admin
 - Yan Wei
 - Fengzhong Qu
+author_notes:
+- "通讯作者"
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
 date: '2025-06-16T00:00:00Z'
 doi: 10.1109/OCEANS58557.2025.11104717
 publishDate: '2025-06-16T00:00:00Z'

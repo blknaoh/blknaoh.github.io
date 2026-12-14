@@ -1,5 +1,5 @@
 ---
-title: "一种水下目标定位方法和装置"
+title: "Method and Apparatus for Underwater Target Localization"
 authors:
 - 瞿逢重
 - 朱昊頔
@@ -11,47 +11,23 @@ authors:
 - 朱江
 - 魏艳
 - 涂星滨
-date: "2024-12-24T00:00:00Z"
-doi: ""
-publishDate: "2024-12-24T00:00:00Z"
+date: "2025-03-18T00:00:00Z"
+publishDate: "2025-03-18T00:00:00Z"
 publication_types: ["patent"]
-publication: "Chinese invention patent. Grant publication no.: CN119334360B. Status: Granted."
-publication_short: "Chinese Invention Patent"
-abstract: "Chinese invention patent associated with Shaojian Yang / 杨劭坚. Grant publication no.: CN119334360B. Status: Granted. Source: CNIPA Patent Publication and Gazette."
-summary: "Granted: CN119334360B."
+publication: "Chinese invention patent (granted), CN119334360B"
+publication_short: "Chinese invention patent (granted), CN119334360B"
+abstract: "Application 202411908457.2 was filed on 24 December 2024. The grant was announced on 18 March 2025."
+summary: "Application 202411908457.2 was filed on 24 December 2024. The grant was announced on 18 March 2025."
 tags:
 - Chinese invention patents
 featured: false
 links:
-- name: CNIPA gazette record
-  url: "http://epub.cnipa.gov.cn/patent/CN119334360B"
-- name: CNIPA patent publication search
-  url: "https://epub.cnipa.gov.cn/"
-url_pdf: ""
-url_code: ""
-url_dataset: ""
-url_poster: ""
-url_project: ""
-url_slides: ""
-url_source: ""
-url_video: ""
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
-projects: []
-slides: ""
+- name: "CNIPA publication search"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN119334360B/zh"
 ---
 
-This Chinese invention patent is listed as an individual entry together with journal and conference papers.
+**Original Chinese title**
 
-- Grant publication no.: CN119334360B
-- Filing date: 2024-12-24
-- Grant publication date: 2025-03-18
-- Inventors: 瞿逢重; 朱昊頔; 杨劭坚; 周鑫祎; 芦义; 左名久; 胡珊; 朱江; 魏艳; 涂星滨
-- Status: Granted
-- Source: CNIPA Patent Publication and Gazette
-- Official gazette record: <http://epub.cnipa.gov.cn/patent/CN119334360B>
-- Official search: <https://epub.cnipa.gov.cn/>
-
-*Note:* The CNIPA patent register and official search system control for later legal-status changes.
+一种水下目标定位方法和装置

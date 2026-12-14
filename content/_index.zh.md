@@ -22,13 +22,13 @@ sections:
 
         ### 科研奖励
 
-        **2026年度中国造船工程学会科技进步一等奖**\
+        **[2026年度中国造船工程学会科技进步一等奖](http://www.csname.org.cn/cms/news/1000194.html)**（拟授奖，已公示）\
         空海跨域光声多模态通信与自适应组网关键技术研究及应用（排名4/15）
 
-        **2025年度中国通信学会科学技术奖一等奖**\
+        **[2025年度中国通信学会科学技术奖一等奖](https://px.china-cic.cn/Detail/24/6900/6900)**\
         高性能远程水声通信与跨域协同组网技术及应用（排名9/13）
 
-        **2023年度浙江省技术发明奖一等奖**\
+        **[2023年度浙江省技术发明奖一等奖](https://apiv4.cst123.cn/cst/news/detail?id=1044585120964542464)**\
         轻量化高速中频水声通信技术与应用（排名4/6）
     design:
       columns: '2'
@@ -39,13 +39,13 @@ sections:
       text: |-
         ### 学术服务
 
-        2026年5月，在三亚举行的OCEANS 2026国际会议上担任“水声遥测与通信”分会场主席。7月，受邀在苏州“光与海”论坛作报告《[非对准场景下的直接声学跨介质通信：信道建模与实验验证](/zh/publication/wang2026oceanscrossmedium/)》。
+        2026年5月，在三亚举行的OCEANS 2026国际会议上担任[“水声遥测与通信1”分会场](https://program-sanya26.oceanstechnical.org/glance.cfm)主席。7月，受邀在苏州[“光与海”论坛](https://xxgk.ysu.edu.cn/info/1009/22450.htm)作报告《[非对准场景下的直接声学跨介质通信：信道建模与实验验证](/zh/publication/wang2026oceanscrossmedium/)》。
 
         曾为*The Journal of the Acoustical Society of America*、*IEEE Sensors Journal*、*IEEE Sensors Letters*、*IEEE Transactions on Intelligent Vehicles*、*International Journal of Communication Systems*和*Scientific Reports*审稿。
 
         ### 学生指导
 
-        协助指导7名研究生。作为第一指导教师，指导3名研究生获第九届（2026）全国大学生嵌入式芯片与系统设计竞赛FPGA创新设计赛道全国一等奖。
+        作为第一指导教师，指导研究生团队获第九届（2026）全国大学生嵌入式芯片与系统设计竞赛[FPGA创新设计赛道全国一等奖](http://www.fpgachina.cn/notice-details.html?id=62)。
 
         与瞿逢重教授共同指导的本科生科研训练项目《基于正交时延尺度空间调制的水声通信研究》获国家级立项。
     design:
@@ -76,6 +76,7 @@ sections:
     id: featured
     content:
       title: 代表性论文
+      count: 4
       filters:
         folders:
           - publication

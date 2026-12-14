@@ -17,7 +17,9 @@ zh:
   contentDir: content
   title: Shaojian Yang
   params:
-    description: 杨劭坚的个人学术主页。
+    marketing:
+      seo:
+        description: 浙江大学杨劭坚的个人学术主页，介绍水声通信、光纤分布式声传感和跨介质声通信研究。
     locale:
       date_format: '2006年1月2日'
     publications:

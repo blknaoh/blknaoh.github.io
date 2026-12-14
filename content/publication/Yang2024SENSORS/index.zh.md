@@ -24,9 +24,9 @@ publishDate: '2024-10-20T00:00:00Z'
 publication_types:
 - paper-conference
 publication: In *IEEE SENSORS 2024* - Kobe, Japan
-abstract: 水下航行器通过声波向岸站回传数据，岸站利用海缆产生的磁场向航行器发送信息。海试中，上行和下行速率分别约为1117 bps和7.2 bps。
+abstract: "研究面向自主式水下航行器的数据回传和指令接收。2023年8月，研究人员从船上向水下发射声信号，岸站通过海缆中的光纤接收数据，上行速率约为1117 bps。11月，研究人员另行测试下行链路，用海缆上方的磁强计接收指令信号，速率约为7.2 bps。"
 tags: []
-summary: "海试中，水下航行器利用海底光电复合缆与岸站双向通信，上行速率约为1117 bps，下行速率约为7.2 bps。"
+summary: "第一作者｜两次海试分别验证了海缆的水声上行和磁通信下行，速率约为1117 bps和7.2 bps。"
 featured: true
 url_pdf: ''
 url_code: ''
@@ -42,3 +42,5 @@ image:
   preview_only: false
 slides: ''
 ---
+
+相关博文 · [一根海缆，怎么把数据传上岸、把指令传下去？](/zh/post/das-underwater-communications/)

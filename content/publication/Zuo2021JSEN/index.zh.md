@@ -30,7 +30,7 @@ tags:
 - 水下光缆
 - 水下通信
 summary: "铠装海底光缆接收的水声信号有何特点？实测数据揭示了相邻缆段对多径传播的影响和低频噪声的主要来源。"
-featured: true
+featured: false
 url_doi: https://doi.org/10.1109/JSEN.2021.3115581
 url_code: ''
 url_dataset: ''
@@ -46,3 +46,5 @@ image:
 projects: []
 slides: ''
 ---
+
+相关博文 · [一根海缆，怎么把数据传上岸、把指令传下去？](/zh/post/das-underwater-communications/)

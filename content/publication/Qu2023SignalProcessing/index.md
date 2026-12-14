@@ -11,13 +11,14 @@ date: "2023-11-01T00:00:00Z"
 doi: "10.16798/j.issn.1003-0530.2023.10.007"
 publishDate: "2023-10-01T00:00:00Z"
 publication_types: ["article-journal"]
-publication: "*信号处理*"
+publication: "*信号处理*, 39(10), 1793–1804"
 abstract: 本文研究短时水声通信信号的调制识别问题，结合GRU与ResNet建立识别模型，以提升复杂水声信道条件下短时信号调制方式判别的稳健性与准确性。
 tags:
 - 水声通信
 - 调制识别
 - GRU
 - ResNet
+links: [{"name": "Journal article", "url": "https://signal.ejournal.org.cn/article/doi/10.16798/j.issn.1003-0530.2023.10.007"}]
 featured: false
 url_pdf: ""
 url_code: ""

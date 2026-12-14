@@ -1,5 +1,5 @@
 ---
-title: "一种利用时空分集的跨水气界面信号传输装置及方法"
+title: "Signal Transmission Across the Water–Air Interface Using Space–Time Diversity"
 authors:
 - 魏艳
 - admin_CH
@@ -9,47 +9,23 @@ authors:
 - 李志鹏
 - 涂星滨
 - 钱靖瑜
-date: "2022-12-16T00:00:00Z"
-doi: ""
-publishDate: "2022-12-16T00:00:00Z"
+date: "2024-06-25T00:00:00Z"
+publishDate: "2024-06-25T00:00:00Z"
 publication_types: ["patent"]
-publication: "Chinese invention patent. Grant publication no.: CN116073913B. Status: Granted."
-publication_short: "Chinese Invention Patent"
-abstract: "Chinese invention patent associated with Shaojian Yang / 杨劭坚. Grant publication no.: CN116073913B. Status: Granted. Source: CNIPA Patent Publication and Gazette."
-summary: "Granted: CN116073913B."
+publication: "Chinese invention patent (granted), CN116073913B"
+publication_short: "Chinese invention patent (granted), CN116073913B"
+abstract: "Application 202211624138.X was filed on 16 December 2022. The grant was announced on 25 June 2024."
+summary: "Application 202211624138.X was filed on 16 December 2022. The grant was announced on 25 June 2024."
 tags:
 - Chinese invention patents
 featured: false
 links:
-- name: CNIPA gazette record
-  url: "http://epub.cnipa.gov.cn/patent/CN116073913B"
-- name: CNIPA patent publication search
-  url: "https://epub.cnipa.gov.cn/"
-url_pdf: ""
-url_code: ""
-url_dataset: ""
-url_poster: ""
-url_project: ""
-url_slides: ""
-url_source: ""
-url_video: ""
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
-projects: []
-slides: ""
+- name: "CNIPA publication search"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN116073913B/zh"
 ---
 
-This Chinese invention patent is listed as an individual entry together with journal and conference papers.
+**Original Chinese title**
 
-- Grant publication no.: CN116073913B
-- Filing date: 2022-12-16
-- Grant publication date: 2024-06-25
-- Inventors: 魏艳; 杨劭坚; 何雨嘉; 瞿逢重; 陆雪松; 李志鹏; 涂星滨; 钱靖瑜
-- Status: Granted
-- Source: CNIPA Patent Publication and Gazette
-- Official gazette record: <http://epub.cnipa.gov.cn/patent/CN116073913B>
-- Official search: <https://epub.cnipa.gov.cn/>
-
-*Note:* The CNIPA patent register and official search system control for later legal-status changes.
+一种利用时空分集的跨水气界面信号传输装置及方法

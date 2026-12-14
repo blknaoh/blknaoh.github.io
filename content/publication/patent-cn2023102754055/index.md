@@ -1,5 +1,5 @@
 ---
-title: "一种基于距离测算的水声节点自适应重传方法"
+title: "Adaptive Retransmission for Underwater Acoustic Nodes Based on Range Measurements"
 authors:
 - 瞿逢重
 - 陈熙铭
@@ -10,47 +10,23 @@ authors:
 - 李志鹏
 - admin_CH
 - 陆雪松
-date: "2023-03-21T00:00:00Z"
-doi: ""
-publishDate: "2023-03-21T00:00:00Z"
+date: "2026-03-20T00:00:00Z"
+publishDate: "2026-03-20T00:00:00Z"
 publication_types: ["patent"]
-publication: "Chinese invention patent. Grant publication no.: CN116545592B. Status: Granted."
-publication_short: "Chinese Invention Patent"
-abstract: "Chinese invention patent associated with Shaojian Yang / 杨劭坚. Grant publication no.: CN116545592B. Status: Granted. Source: CNIPA Patent Publication and Gazette."
-summary: "Granted: CN116545592B."
+publication: "Chinese invention patent (granted), CN116545592B"
+publication_short: "Chinese invention patent (granted), CN116545592B"
+abstract: "Application 202310275405.5 was filed on 21 March 2023. The grant was announced on 20 March 2026."
+summary: "Application 202310275405.5 was filed on 21 March 2023. The grant was announced on 20 March 2026."
 tags:
 - Chinese invention patents
 featured: false
 links:
-- name: CNIPA gazette record
-  url: "http://epub.cnipa.gov.cn/patent/CN116545592B"
-- name: CNIPA patent publication search
-  url: "https://epub.cnipa.gov.cn/"
-url_pdf: ""
-url_code: ""
-url_dataset: ""
-url_poster: ""
-url_project: ""
-url_slides: ""
-url_source: ""
-url_video: ""
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
-projects: []
-slides: ""
+- name: "CNIPA publication search"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN116545592B/zh"
 ---
 
-This Chinese invention patent is listed as an individual entry together with journal and conference papers.
+**Original Chinese title**
 
-- Grant publication no.: CN116545592B
-- Filing date: 2023-03-21
-- Grant publication date: 2026-03-20
-- Inventors: 瞿逢重; 陈熙铭; 楼汀炜; 郑纪星; 涂星滨; 魏艳; 李志鹏; 杨劭坚; 陆雪松
-- Status: Granted
-- Source: CNIPA Patent Publication and Gazette
-- Official gazette record: <http://epub.cnipa.gov.cn/patent/CN116545592B>
-- Official search: <https://epub.cnipa.gov.cn/>
-
-*Note:* The CNIPA patent register and official search system control for later legal-status changes.
+一种基于距离测算的水声节点自适应重传方法

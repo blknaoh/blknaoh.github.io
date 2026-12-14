@@ -7,6 +7,13 @@ authors:
 - Yi Lu
 - admin
 - Fengzhong Qu
+author_notes:
+- ""
+- "Corresponding author"
+- ""
+- ""
+- ""
+- ""
 date: "2026-07-22T00:00:00Z"
 doi: "10.1109/TMC.2026.3715993"
 publishDate: "2026-07-22T00:00:00Z"

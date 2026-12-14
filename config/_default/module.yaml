@@ -8,3 +8,18 @@ imports:
   - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-plugin-netlify
   - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-plugin-reveal
   - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-bootstrap/v5
+
+# Keep the theme's sample pages and PDFs out of search results and deployments.
+mounts:
+  - source: content
+    target: content
+    excludeFiles:
+      - 'event/example/**'
+      - 'project/example/**'
+      - 'project/external-project/**'
+      - 'slides/example/**'
+      - 'publication/Yang2023Acoustics/conference-paper.pdf'
+  - source: static
+    target: static
+    excludeFiles:
+      - 'uploads/resume.pdf'

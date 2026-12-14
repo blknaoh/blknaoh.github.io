@@ -22,7 +22,7 @@ doi: 10.1109/JSEN.2024.3464860
 publishDate: '2024-09-26T00:00:00Z'
 publication_types:
 - article-journal
-publication: "*IEEE Sensors Journal*"
+publication: "*IEEE Sensors Journal*, 24(22), 38061–38070"
 publication_short: ''
 abstract: 源节点在选择多条不相交的路由时，考虑不同路径间的传输干扰。海试表明，这种方法能减少高负载水声网络中的数据包碰撞。
 featured: false

@@ -15,16 +15,16 @@ publishDate: "2026-12-04T00:00:00Z"
 publication_types: ["patent"]
 publication: "Chinese invention patent (granted), CN122419630B"
 publication_short: "Chinese invention patent (granted), CN122419630B"
-abstract: "Application 202610885283.5 was filed on 18 June 2026 and granted on 4 December 2026 as CN122419630B."
-summary: "Application 202610885283.5 was filed on 18 June 2026 and granted on 4 December 2026 as CN122419630B."
+abstract: "Application 202610885283.5 was filed on 18 June 2026. The grant was announced on 4 December 2026."
+summary: "Application 202610885283.5 was filed on 18 June 2026. The grant was announced on 4 December 2026."
 tags:
 - Chinese invention patents
 featured: false
 links:
-- name: CNIPA gazette record
-  url: "http://epub.cnipa.gov.cn/patent/CN122419630B"
-- name: CNIPA patent search
+- name: "CNIPA publication search"
   url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN122419630B/zh"
 ---
 
 **Original Chinese title**

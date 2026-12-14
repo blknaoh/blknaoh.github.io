@@ -42,7 +42,7 @@ tags:
 - Underwater cables
 - Underwater communication
 summary: "Field measurements reveal how adjacent sections of an armored submarine cable affect signal arrivals and where low-frequency noise originates."
-featured: true
+featured: false
 
 # links:
 # - name: ""
@@ -78,3 +78,4 @@ projects: []
 slides: ""
 ---
 
+Research note · [How a submarine cable can carry data in both directions](/post/das-underwater-communications/)

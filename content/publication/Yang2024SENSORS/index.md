@@ -39,7 +39,7 @@ publication_types: ['paper-conference']
 publication: In *IEEE SENSORS 2024* - Kobe, Japan
 # publication_short: 
 
-abstract: Communication is crucial for underwater telemetry with autonomous underwater vehicles (AUVs). Traditional seabed-station-based communication methods face challenges due to high costs and limited range. Utilizing distributed acoustic sensing (DAS) and quantum sensing technologies, we propose a novel solution for bidirectional communication via submarine cables. AUVs can transmit data through existing submarine cables without surfacing or additional seabed stations. Sea trials show that our solution achieves an uplink rate of approximately 1117 bps and a downlink rate of approximately 7.2 bps. The integrated acoustic-optic-magnetic sensing solution enables AUVs to perform telemetry through submarine cables, expanding their operational scenarios.
+abstract: "In August 2023 a boat carried a submerged acoustic transmitter near a submarine cable. Distributed acoustic sensing on the optical fiber recovered data at about 1,117 bps. In November a separate trial used a magnetometer above the cable to receive signals at about 7.2 bps. The two trials tested the uplink and downlink of a proposed telemetry system for autonomous underwater vehicles."
 
 
 # Summary. An optional shortened abstract.
@@ -47,7 +47,7 @@ abstract: Communication is crucial for underwater telemetry with autonomous unde
 tags: []
 
 # Display this page in the Featured widget?
-summary: "In sea trials, a submarine cable carried data between an underwater vehicle and a shore station at about 1,117 bps upstream and 7.2 bps downstream."
+summary: "First author · Two sea trials tested separate paths for sending data to shore and commands back through a submarine cable."
 featured: true
 
 # Custom links (uncomment lines below)
@@ -85,3 +85,5 @@ image:
 #   Otherwise, set `slides: ""`.
 slides: ""
 ---
+
+Research note · [How a submarine cable can carry data in both directions](/post/das-underwater-communications/)

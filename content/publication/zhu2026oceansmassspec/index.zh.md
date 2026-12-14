@@ -12,6 +12,18 @@ authors:
 - Zhongyong Yan
 - Yan Wei
 - Fengzhong Qu
+author_notes:
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- "通讯作者"
+- ""
+- ""
 date: "2026-05-25T00:00:00Z"
 doi: "10.1109/OCEANS66983.2026.11616885"
 publishDate: "2026-05-25T00:00:00Z"

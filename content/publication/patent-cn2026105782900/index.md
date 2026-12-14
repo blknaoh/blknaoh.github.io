@@ -1,5 +1,5 @@
 ---
-title: "水声传感网络拓扑分簇方法、系统、设备、介质及产品"
+title: "Topology Clustering in Underwater Acoustic Sensor Networks"
 authors:
 - 魏艳
 - 袁宇
@@ -9,47 +9,23 @@ authors:
 - admin_CH
 - 魏建仓
 - 赵翼
-date: "2026-04-29T00:00:00Z"
-doi: ""
-publishDate: "2026-04-29T00:00:00Z"
+date: "2026-07-31T00:00:00Z"
+publishDate: "2026-07-31T00:00:00Z"
 publication_types: ["patent"]
-publication: "Chinese invention patent. Grant publication no.: CN122120183B. Status: Granted."
-publication_short: "Chinese Invention Patent"
-abstract: "Chinese invention patent associated with Shaojian Yang / 杨劭坚. Grant publication no.: CN122120183B. Status: Granted. Source: CNIPA Patent Publication and Gazette."
-summary: "Granted: CN122120183B."
+publication: "Chinese invention patent (granted), CN122120183B"
+publication_short: "Chinese invention patent (granted), CN122120183B"
+abstract: "Application 202610578290.0 was filed on 29 April 2026. The grant was announced on 31 July 2026."
+summary: "Application 202610578290.0 was filed on 29 April 2026. The grant was announced on 31 July 2026."
 tags:
 - Chinese invention patents
 featured: false
 links:
-- name: CNIPA gazette record
-  url: "http://epub.cnipa.gov.cn/patent/CN122120183B"
-- name: CNIPA patent publication search
-  url: "https://epub.cnipa.gov.cn/"
-url_pdf: ""
-url_code: ""
-url_dataset: ""
-url_poster: ""
-url_project: ""
-url_slides: ""
-url_source: ""
-url_video: ""
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
-projects: []
-slides: ""
+- name: "CNIPA publication search"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN122120183B/zh"
 ---
 
-This Chinese invention patent is listed as an individual entry together with journal and conference papers.
+**Original Chinese title**
 
-- Grant publication no.: CN122120183B
-- Filing date: 2026-04-29
-- Grant publication date: 2026-07-31
-- Inventors: 魏艳; 袁宇; 陈孜; 聂佛媛; 瞿逢重; 杨劭坚; 魏建仓; 赵翼
-- Status: Granted
-- Source: CNIPA Patent Publication and Gazette
-- Official gazette record: <http://epub.cnipa.gov.cn/patent/CN122120183B>
-- Official search: <https://epub.cnipa.gov.cn/>
-
-*Note:* The CNIPA patent register and official search system control for later legal-status changes.
+水声传感网络拓扑分簇方法、系统、设备、介质及产品

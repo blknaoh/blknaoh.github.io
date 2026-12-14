@@ -55,13 +55,13 @@ sections:
 
         ### Research awards
 
-        **2026 · First Prize for Scientific and Technological Progress**, Chinese Society of Naval Architects and Marine Engineers\
+        **[2026 · First Prize for Scientific and Technological Progress](http://www.csname.org.cn/cms/news/1000194.html)** (proposed award, public notice issued), Chinese Society of Naval Architects and Marine Engineers\
         Multimodal optical and acoustic communication and adaptive networking across the air–sea interface (4th of 15 contributors)
 
-        **2025 · First Prize, Science and Technology Award**, China Institute of Communications\
+        **[2025 · First Prize, Science and Technology Award](https://px.china-cic.cn/Detail/24/6900/6900)**, China Institute of Communications\
         Long-range underwater acoustic communication and cooperative networking across domains (9th of 13 contributors)
 
-        **2023 · First Prize, Zhejiang Provincial Technological Invention Award**\
+        **[2023 · First Prize, Zhejiang Provincial Technological Invention Award](https://apiv4.cst123.cn/cst/news/detail?id=1044585120964542464)**\
         Lightweight, high-speed underwater acoustic communication at mid frequencies (4th of 6 contributors)
     design:
       columns: '2'
@@ -72,13 +72,13 @@ sections:
       text: |-
         ### Academic service
 
-        In May 2026, Yang chaired the “Acoustic Telemetry and Communication 1” session at OCEANS 2026 Sanya. In July, he gave an invited talk at the Light and Ocean Forum in Suzhou on [direct water-to-air acoustic communication](/publication/wang2026oceanscrossmedium/) with a misaligned transmitter and receiver.
+        In May 2026, Yang chaired the [Acoustic Telemetry and Communication 1 session](https://program-sanya26.oceanstechnical.org/glance.cfm) at OCEANS 2026 Sanya. In July, he gave an invited talk at the [Light and Ocean Forum](https://xxgk.ysu.edu.cn/info/1009/22450.htm) in Suzhou on [direct water-to-air acoustic communication](/publication/wang2026oceanscrossmedium/) with a misaligned transmitter and receiver.
 
         He has reviewed manuscripts for *The Journal of the Acoustical Society of America*, *IEEE Sensors Journal*, *IEEE Sensors Letters*, *IEEE Transactions on Intelligent Vehicles*, *International Journal of Communication Systems* and *Scientific Reports*.
 
         ### Student mentoring
 
-        Yang has helped supervise seven graduate students. As lead adviser, he guided a team of three graduate students to a national first prize in the FPGA Innovation Design track of the 9th National College Student Embedded Chip and System Design Competition in 2026.
+        As lead adviser, Yang guided a graduate student team to a [national first prize in the FPGA Innovation Design track](http://www.fpgachina.cn/notice-details.html?id=62) of the 9th National College Student Embedded Chip and System Design Competition in 2026.
 
         He and Professor Fengzhong Qu co-supervised an undergraduate project on orthogonal delay-scale space modulation for underwater acoustic communication. The project was selected for national support.
     design:
@@ -234,6 +234,7 @@ sections:
     id: featured
     content:
       title: Featured Publications
+      count: 4
       filters:
         folders:
           - publication

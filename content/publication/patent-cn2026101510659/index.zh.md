@@ -1,5 +1,5 @@
 ---
-title: 一种冰系留剖面节点自适应任务调度方法及系统
+title: "一种冰系留剖面节点自适应任务调度方法及系统"
 authors:
 - admin
 - 谢金浩
@@ -10,47 +10,19 @@ authors:
 - 何佳敏
 - 瞿逢重
 - 姚建铨
-date: '2026-02-03T00:00:00Z'
-doi: ''
-publishDate: '2026-02-03T00:00:00Z'
-publication_types:
-- patent
-publication: 中国发明专利。授权公告号：CN121644676B。状态：已授权。
-publication_short: 中国发明专利
-abstract: 与杨劭坚相关的中国发明专利。授权公告号：CN121644676B。状态：已授权。来源：国家知识产权局中国专利公布公告。
-summary: 已授权：CN121644676B。
+date: "2026-04-17T00:00:00Z"
+publishDate: "2026-04-17T00:00:00Z"
+publication_types: ["patent"]
+publication: "中国发明专利（已授权），CN121644676B"
+publication_short: "中国发明专利（已授权），CN121644676B"
+abstract: "申请号202610151065.9，申请日为2026年2月3日，2026年4月17日获授权。"
+summary: "申请号202610151065.9，申请日为2026年2月3日，2026年4月17日获授权。"
 tags:
 - 中国发明专利
 featured: false
 links:
-- name: 国家知识产权局公告记录
-  url: http://epub.cnipa.gov.cn/patent/CN121644676B
-- name: 国家知识产权局专利公布公告检索
-  url: https://epub.cnipa.gov.cn/
-url_pdf: ''
-url_code: ''
-url_dataset: ''
-url_poster: ''
-url_project: ''
-url_slides: ''
-url_source: ''
-url_video: ''
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
-slides: ''
+- name: "国家知识产权局公布公告查询"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN121644676B/zh"
 ---
-该中国发明专利作为单独成果条目列出，并与期刊论文、会议论文共同展示。
-
-- 授权公告号：CN121644676B
-- 申请日：2026-02-03
-- 授权公告日：2026-04-17
-- 发明人：杨劭坚; 谢金浩; 张润豪; 谢佳轩; 陈永华; 徐航; 何佳敏; 瞿逢重; 姚建铨
-- 状态：已授权
-- 来源：国家知识产权局中国专利公布公告
-- 官方公告记录：<http://epub.cnipa.gov.cn/patent/CN121644676B>
-- 官方检索入口：<https://epub.cnipa.gov.cn/>
-
-*说明：法律状态及后续变更以国家知识产权局专利登记簿和官方检索系统为准。*

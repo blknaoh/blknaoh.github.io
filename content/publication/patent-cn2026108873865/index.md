@@ -17,16 +17,16 @@ publishDate: "2026-12-04T00:00:00Z"
 publication_types: ["patent"]
 publication: "Chinese invention patent application (published), CN123226285A"
 publication_short: "Chinese invention patent application (published), CN123226285A"
-abstract: "Application 202610887386.5 was filed on 18 June 2026 and published on 4 December 2026 as CN123226285A."
-summary: "Application 202610887386.5 was filed on 18 June 2026 and published on 4 December 2026 as CN123226285A."
+abstract: "Application 202610887386.5 was filed on 18 June 2026. The application was published on 4 December 2026."
+summary: "Application 202610887386.5 was filed on 18 June 2026. The application was published on 4 December 2026."
 tags:
 - Chinese invention patents
 featured: false
 links:
-- name: CNIPA gazette record
-  url: "http://epub.cnipa.gov.cn/patent/CN123226285A"
-- name: CNIPA patent search
+- name: "CNIPA publication search"
   url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN123226285A/zh"
 ---
 
 **Original Chinese title**

@@ -10,6 +10,16 @@ authors:
 - Jiayi Feng
 - Yan Wei
 - Fengzhong Qu
+author_notes:
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- "Corresponding author"
+- ""
 date: "2026-05-12T00:00:00Z"
 doi: "10.1109/JOE.2026.3679238"
 publishDate: "2026-01-01T00:00:00Z"

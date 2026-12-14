@@ -9,12 +9,21 @@ authors:
 - Yuhan Zhang
 - Fengzhong Qu
 - Yan Wei
+author_notes:
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- "通讯作者"
 date: "2026-05-25T00:00:00Z"
 doi: "10.1109/OCEANS66983.2026.11617022"
 publishDate: "2026-05-25T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*OCEANS 2026 Sanya*"
-abstract: 当水下发射端与空中接收端不在同一垂线上时，位置偏移会改变声波的传播路径。研究建立了这一场景下的信道模型，并用实验数据进行验证。
+abstract: "在消声水池中，水下声源与空中麦克风水平相距2 m。研究将倏逝波分量纳入传播模型，比较4组二进制相移键控信号的信道冲激响应。模型预测与实测包络的相关系数均超过0.99。"
 tags:
 - 跨介质通信
 - 信道建模
@@ -29,3 +38,5 @@ image:
   preview_only: false
 projects: []
 ---
+
+相关博文 · [无人机偏离声源正上方，还能收到水下信号吗？](/zh/post/water-air-acoustic-link/)

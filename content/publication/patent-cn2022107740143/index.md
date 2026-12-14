@@ -1,51 +1,27 @@
 ---
-title: "一种基于延时自相关的LFM信号和HFM信号区分方法"
+title: "Distinguishing LFM and HFM Signals Using Delayed Autocorrelation"
 authors:
 - 林哲
 - admin_CH
 - 章旻昊
 - 魏艳
-date: "2022-07-01T00:00:00Z"
-doi: ""
-publishDate: "2022-07-01T00:00:00Z"
+date: "2023-09-29T00:00:00Z"
+publishDate: "2023-09-29T00:00:00Z"
 publication_types: ["patent"]
-publication: "Chinese invention patent. Grant publication no.: CN115022145B. Status: Granted."
-publication_short: "Chinese Invention Patent"
-abstract: "Chinese invention patent associated with Shaojian Yang / 杨劭坚. Grant publication no.: CN115022145B. Status: Granted. Source: CNIPA Patent Publication and Gazette."
-summary: "Granted: CN115022145B."
+publication: "Chinese invention patent (granted), CN115022145B"
+publication_short: "Chinese invention patent (granted), CN115022145B"
+abstract: "Application 202210774014.3 was filed on 1 July 2022. The grant was announced on 29 September 2023."
+summary: "Application 202210774014.3 was filed on 1 July 2022. The grant was announced on 29 September 2023."
 tags:
 - Chinese invention patents
 featured: false
 links:
-- name: CNIPA gazette record
-  url: "http://epub.cnipa.gov.cn/patent/CN115022145B"
-- name: CNIPA patent publication search
-  url: "https://epub.cnipa.gov.cn/"
-url_pdf: ""
-url_code: ""
-url_dataset: ""
-url_poster: ""
-url_project: ""
-url_slides: ""
-url_source: ""
-url_video: ""
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
-projects: []
-slides: ""
+- name: "CNIPA publication search"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN115022145B/zh"
 ---
 
-This Chinese invention patent is listed as an individual entry together with journal and conference papers.
+**Original Chinese title**
 
-- Grant publication no.: CN115022145B
-- Filing date: 2022-07-01
-- Grant publication date: 2023-09-29
-- Inventors: 林哲; 杨劭坚; 章旻昊; 魏艳
-- Status: Granted
-- Source: CNIPA Patent Publication and Gazette
-- Official gazette record: <http://epub.cnipa.gov.cn/patent/CN115022145B>
-- Official search: <https://epub.cnipa.gov.cn/>
-
-*Note:* The CNIPA patent register and official search system control for later legal-status changes.
+一种基于延时自相关的LFM信号和HFM信号区分方法

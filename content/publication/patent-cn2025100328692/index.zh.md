@@ -1,5 +1,5 @@
 ---
-title: 基于水声通信的深海图像传输装置、方法、设备、介质及产品
+title: "基于水声通信的深海图像传输装置、方法、设备、介质及产品"
 authors:
 - 魏艳
 - 沈睿杰
@@ -8,47 +8,19 @@ authors:
 - 朱江
 - 涂星滨
 - 瞿逢重
-date: '2025-01-09T00:00:00Z'
-doi: ''
-publishDate: '2025-01-09T00:00:00Z'
-publication_types:
-- patent
-publication: 中国发明专利申请。申请公布号：CN119865693A。状态：已公布发明专利申请。
-publication_short: 中国发明专利
-abstract: 与杨劭坚相关的中国发明专利申请。申请公布号：CN119865693A。状态：已公布发明专利申请。来源：国家知识产权局中国专利公布公告。
-summary: 已公布发明专利申请：CN119865693A。
+date: "2025-04-22T00:00:00Z"
+publishDate: "2025-04-22T00:00:00Z"
+publication_types: ["patent"]
+publication: "中国发明专利申请（已公布），CN119865693A"
+publication_short: "中国发明专利申请（已公布），CN119865693A"
+abstract: "申请号202510032869.2，申请日为2025年1月9日，2025年4月22日公布。"
+summary: "申请号202510032869.2，申请日为2025年1月9日，2025年4月22日公布。"
 tags:
 - 中国发明专利
 featured: false
 links:
-- name: 国家知识产权局公告记录
-  url: http://epub.cnipa.gov.cn/patent/CN119865693A
-- name: 国家知识产权局专利公布公告检索
-  url: https://epub.cnipa.gov.cn/
-url_pdf: ''
-url_code: ''
-url_dataset: ''
-url_poster: ''
-url_project: ''
-url_slides: ''
-url_source: ''
-url_video: ''
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
-slides: ''
+- name: "国家知识产权局公布公告查询"
+  url: "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zlgbggcx/index.html"
+- name: "Google Patents"
+  url: "https://patents.google.com/patent/CN119865693A/zh"
 ---
-该中国发明专利申请作为单独成果条目列出，并与期刊论文、会议论文共同展示。
-
-- 申请公布号：CN119865693A
-- 申请日：2025-01-09
-- 申请公布日：2025-04-22
-- 发明人：魏艳; 沈睿杰; 杨劭坚; 苏家艺; 朱江; 涂星滨; 瞿逢重
-- 状态：已公布发明专利申请
-- 来源：国家知识产权局中国专利公布公告
-- 官方公告记录：<http://epub.cnipa.gov.cn/patent/CN119865693A>
-- 官方检索入口：<https://epub.cnipa.gov.cn/>
-
-*说明：法律状态及后续变更以国家知识产权局专利登记簿和官方检索系统为准。*

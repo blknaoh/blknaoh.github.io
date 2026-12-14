@@ -12,9 +12,6 @@ authors:
   - Wei Yan
   - Fengzhong Qu
 
-# Author notes (optional)
-author_notes: 
-  - 'Corresponding Author'
 
 date: '2023-12-07T00:00:00Z'
 doi: '10.1121/10.0023622'
@@ -28,13 +25,13 @@ publishDate: '2023-10-01T00:00:00Z'
 publication_types: ['presentation']
 
 # Publication name and optional abbreviated publication name.
-publication: In *185th Meeting of the Acoustical Society of America*
-publication_short: In *Acoustics 2023* - Sydney, Australia
+publication: "*The Journal of the Acoustical Society of America*, 154(4 Supplement), A308 (185th Meeting of the Acoustical Society of America, meeting abstract)"
+publication_short: "*JASA*, 154, A308 (meeting abstract)"
 
-abstract: Direct acoustic communication between underwater and airborne nodes has always been considered unfeasible due to the energy loss caused by the strong surface reflection of sound waves. However, contrary to popular belief, our study demonstrates that underwater transducers can effectively transmit detectable acoustic signals in the air. To investigate this phenomenon, we conducted an experiment involving the deployment of an underwater transducer at a depth of 1 m, while an unoccupied aerial vehicle equipped with a voice recorder was positioned at various altitudes ranging from 2 to 30 m and horizontal distances of 0–30 m. Sound pressure levels were measured at 20 different positions within the frequency range of 10–20kHz, and orthogonal frequency division multiplex acoustic communication signals were recorded at specific positions. Our findings reveal the successful establishment of a direct acoustic communication link between the water and air interface, achieving a data rate of 4.565 kbps. This study opens up new possibilities for practical applications in underwater-to-air communication systems.
+abstract: "A recorder on a drone picked up sound from a transducer 1 m underwater. The team measured sound levels at 20 positions and recorded orthogonal frequency-division multiplexing signals at selected positions. This meeting abstract reports a direct water-to-air link at 4.565 kbps."
 
 # Summary. An optional shortened abstract.
-summary:  Our findings reveal the successful establishment of a direct acoustic communication link between the water and air interface, achieving a data rate of 4.565 kbps.
+summary: "A drone received data directly from an underwater acoustic transmitter at 4.565 kbps."
 
 tags: []
 
@@ -77,3 +74,5 @@ projects: []
 #   Otherwise, set `slides: ""`.
 slides: ""
 ---
+
+Research note · [Can a drone hear an underwater transmitter off to one side?](/post/water-air-acoustic-link/)
